@@ -1,0 +1,68 @@
+{
+  "name": "Sara Al-Amri",
+  "contact": ["Riyadh, Saudi Arabia", "+966 50 000 0000", "sara@example.com"],
+  "links": ["linkedin.com/in/sara-example", "github.com/sara-example"],
+  "sections": [
+    {
+      "title": "Summary",
+      "type": "text",
+      "text": "Third-year Software Engineering student with hands-on experience building web apps and data dashboards. Seeking a software or data internship. Available June – August 2027."
+    },
+    {
+      "title": "Education",
+      "type": "entries",
+      "items": [
+        {
+          "heading": "King Saud University — Riyadh, Saudi Arabia",
+          "lines": ["Bachelor of Science in Software Engineering — Year 3  |  GPA: 4.3 / 5.0", "Expected graduation: June 2028"]
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "type": "entries",
+      "items": [
+        {
+          "heading": "Clinic Booking App",
+          "meta": "React, Node.js, PostgreSQL",
+          "lines": ["Team of 3. Built the booking flow and admin dashboard; cut double bookings to zero in testing."]
+        },
+        {
+          "heading": "Sales Dashboard",
+          "meta": "Python, Pandas, Power BI",
+          "lines": ["Cleaned 50k rows of sales data and built a dashboard used by a local store owner."]
+        }
+      ]
+    },
+    {
+      "title": "Experience",
+      "type": "entries",
+      "items": [
+        {
+          "heading": "IT Support Volunteer — University IT Club",
+          "meta": "Sep 2025 – Present",
+          "bullets": ["Fixed hardware and network issues for 100+ students.", "Ran two workshops on Git basics."]
+        }
+      ]
+    },
+    {
+      "title": "Achievements",
+      "type": "bullets",
+      "items": ["2nd place — University Hackathon 2026"]
+    },
+    {
+      "title": "Technical Skills",
+      "type": "keyvalue",
+      "items": [
+        ["Languages", "Python, JavaScript, SQL, Java"],
+        ["Frameworks", "React, Node.js, Flask"],
+        ["Tools", "Git, Docker, Power BI, Linux"]
+      ]
+    },
+    {
+      "title": "Languages",
+      "type": "inline",
+      "items": ["Arabic (native)", "English (fluent)"]
+    }
+  ]
+}

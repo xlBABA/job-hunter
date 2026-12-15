@@ -1,0 +1,16 @@
+{
+  "name": "job-hunter",
+  "description": "job-hunter: ATS CV builder and automatic job / internship / co-op applications for Claude.",
+  "owner": {
+    "name": "Mohammad Hawasmir",
+    "url": "https://github.com/xlBABA"
+  },
+  "plugins": [
+    {
+      "name": "job-hunter",
+      "source": "./plugins/job-hunter",
+      "description": "/cv, /apply and /followup — ATS CVs, automatic job applications and reply tracking.",
+      "version": "0.1.0"
+    }
+  ]
+}

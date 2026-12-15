@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# user data folder created when running the plugin from the repo root
+/job-hunter/
