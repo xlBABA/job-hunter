@@ -1,7 +1,5 @@
 # job-hunter
 
-<img src="../../docs/sample-cv.png" width="380" alt="Sample CV"> <img src="../../docs/sample-report.png" width="300" alt="Sample report">
-
 <div dir="rtl">
 
 ## وش هذا؟
@@ -18,6 +16,8 @@
 ينفع للي يدوّر تدريب تعاوني أو صيفي أو وظيفة.
 
 </div>
+
+<img src="../../docs/sample-cv.png" width="380" alt="Sample CV"> <img src="../../docs/sample-report.png" width="300" alt="Sample report">
 
 ## Commands
 
