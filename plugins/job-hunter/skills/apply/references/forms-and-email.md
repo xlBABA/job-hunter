@@ -46,6 +46,9 @@ Use the browser's file-upload tool when it has one. Otherwise:
   Thanks,
   <Name> · <phone>
   ```
+  For a job, change the second line to what matters there (graduate or experienced, not "student"):
+  `أنا <الاسم>، خريج <التخصص> من <الجامعة>، وعندي <عدد> سنوات خبرة في <المجال>. حاب أقدّم على وظيفة <المسمى> في <المدينة>.`
+  `I'm <Name>, a <job title> with <n> years in <field>. I'd like to apply for the <role> role in <city>.`
 - If the ad needs a document the user doesn't have yet (university letter, transcript), still prepare the draft and note it in "Needs You".
 
 ## Telegram / WhatsApp / X ads

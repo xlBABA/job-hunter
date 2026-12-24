@@ -13,19 +13,11 @@ The seed lists below are only a starting point. The real job is the **discovery 
   - `"<company name>" careers internship <year>` for big local companies (telcos, banks, government, big tech)
 - **Company career pages** of large employers in the target city (search "top tech companies in <city>").
 - **University career portals / bulletins** of the user's university and big local universities — they post partner openings.
+- **Many startups at once**: `CAR.startups({boards: {workable: ['name'], greenhouse: ['name'], ashby: ['name']}, where: '<country>|<city>'})` from `scripts/careers-helper.js`. The names are in the companies' careers links.
 - **Job boards**: Indeed (country site), Glassdoor, Bayt (Gulf), GulfTalent, Naukrigulf, Wuzzuf (Egypt), Prosple.
 
 ## Saudi Arabia
-- **Telegram public channels** — often the fastest source, with deadlines and direct links. Only *channels* have a public page (`https://t.me/s/<channel>`, no account or joining); groups, private channels and WhatsApp can't be read. Open one in the browser, paste `scripts/telegram-helper.js`, then `await TG.pull(['cooptraning_inksa','coopksa','cd4cd','ewdifh'], {days: 14})`:
-  - `cooptraning_inksa` — co-op ads, many with Google Forms and HR emails
-  - `coopksa` — "فرص التدريب التعاوني", co-op places listed with city and majors
-  - `cd4cd` — "وظيفتك علينا" (jobs, training-to-hire programs)
-  - `ewdifh` — "أي وظيفة" (direct links to the official page)
-  - The user's own suggestions, or names found in ads: check with `await TG.exists(['name'])`, add the good ones to `job-hunter/sources.md`.
-- Job news sites that repost co-op ads with apply links: wdeftksa.com, linkedksa.com, jobzaty.com, alwdaif.com, itawteen.com, shoghll.com. Open the ad there before applying: it lists the conditions (nationality, year, duration) the channel post leaves out.
-- Training platforms: kala-ksa.com (co-op places with adjustable duration; student account + university letter).
-- Big employers' own portals (most on Oracle/SuccessFactors/Workday): Aramco, SABIC, stc, Elm, Tawal, Mobily, Zain, SDAIA, NCA, Saudi banks (Alinma, Al Rajhi, SNB), Ma'aden, Red Sea Global, NEOM, Qiddiya, ROSHN, National Water Company, GOSI.
-- **Watch for** (put in Skipped when they apply): "Saudi nationals only", "registered in Tamheer / Taqat / Hadaf" (graduates), "Saudi university students only", a university drop-down without the user's university, "female only".
+Read `saudi-arabia.md`: more than 100 sources (Telegram, news sites, job boards, startups, big employers, ministries, and the platforms for Saudi nationals), which ones fit this user, and how to go through all of them with `scripts/sources.py`.
 
 ## Malaysia
 - **JobStreet** (my.jobstreet.com) — start here, see `jobstreet.md`.

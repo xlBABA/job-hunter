@@ -1,10 +1,10 @@
 {
   "name": "job-hunter",
-  "version": "0.2.0",
-  "description": "Builds ATS-friendly CVs and applies to jobs, internships and co-ops for you across LinkedIn, JobStreet, Telegram, Google Forms, job boards and company sites — then tracks replies.",
+  "version": "0.3.0",
+  "description": "Builds ATS-friendly CVs and applies to jobs, internships, co-op training and graduate programs for you across LinkedIn, Telegram, job boards, startups, big employers and Google Forms, with 100+ Saudi sources — then tracks replies.",
   "author": { "name": "Mohammad Hawasmir", "url": "https://github.com/xlBABA" },
   "homepage": "https://github.com/xlBABA/job-hunter",
   "repository": "https://github.com/xlBABA/job-hunter",
   "license": "MIT",
-  "keywords": ["jobs", "internship", "co-op", "cv", "resume", "ats", "linkedin", "career"]
+  "keywords": ["jobs", "internship", "co-op", "cv", "resume", "ats", "linkedin", "career", "saudi-arabia", "tamheer"]
 }

@@ -1,4 +1,4 @@
-// job-hunter LinkedIn Easy Apply helper (v0.2).
+// job-hunter LinkedIn Easy Apply helper (v0.3).
 // Paste the WHOLE file into the browser's "run JavaScript" tool on a linkedin.com/jobs page
 // (LinkedIn blocks eval, so do not load it with eval/localStorage). Then set window.JH and call JHL.* methods.
 //
@@ -13,7 +13,7 @@
 //     cover: 'short cover letter text',   // optional, used for "cover letter" textareas
 //     work: [['Data Entry', '5/2026', '6/2026']],   // [part of job title, start m/yyyy, end m/yyyy or null = current]
 //     avoid: ['acme|it intern'],                    // from: tracker.py seen  -> skips reposts of the same role
-//     skip: [['saudi nationals? only', 'nationals only']],  // [regex on the job description, reason]
+//     skip: [['saudi nationals? only', 'nationals only']],  // [regex on the title + description, reason]
 //     gap: [25, 50],            // seconds to wait between applications (random in range)
 //   };
 //   await JHL.search('cyber security intern', '100459316', 'r604800') -> [{id,title,company,place,applied}]
@@ -281,8 +281,8 @@
       if (/Application submitted|Applied \d+ \w+ ago/.test(main)) return 'SKIP:already applied';
       if (/No longer accepting applications/.test(main)) return 'SKIP:closed';
       if (this.repost()) return 'SKIP:applied earlier (repost)';
-      const about = this.about();
-      for (const [re, why] of (J().skip || [])) if (new RegExp(re, 'i').test(about)) return 'SKIP:' + why;
+      const ad = this.heading() + '\n' + this.about();
+      for (const [re, why] of (J().skip || [])) if (new RegExp(re, 'i').test(ad)) return 'SKIP:' + why;
       const b = [...document.querySelectorAll('main button, main a')].find(x => /Easy Apply/.test(x.innerText) && x.offsetParent);
       if (!b) return 'SKIP:no Easy Apply (external site)';
       b.click(); await wait(3000);

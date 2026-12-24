@@ -12,9 +12,26 @@ Keep the user's answers in `job-hunter/answers.md` (template below). Build it fr
 
 Always truthful: never claim a nationality, degree, graduation, certification, or experience the user does not have — answer "No" honestly and let the employer decide. If a posting is plainly closed to the user (e.g. "nationals only"), skip it instead of applying.
 
+**Nationality** decides many answers, so take it only from the user (`answers.md`), never from a guess. For a Saudi, "Are you a Saudi national?" is Yes and "Do you need sponsorship?" is No in Saudi Arabia; for a resident it is No, plus their real iqama and transfer situation.
+
 ## Rules for LinkedIn (JH.rules) and JobStreet (JS.rules), built from answers.md
 Put questions in every language the ads use, e.g. `['saudi national|سعودي الجنسية', 'No|لا']`, `['متطلب للتخرج', 'Yes|نعم']`.
-Order matters (first match wins). Example for a student; replace values from the user's answers:
+Order matters (first match wins). Every value below is an example for one invented person (a student who is not Saudi). Replace **all** of them from the user's answers; delete a line you have no answer for, so it comes back as `NEED:`.
+
+Lines that change with the person:
+
+| Question | Saudi student | Saudi graduate | Resident, employed |
+|---|---|---|---|
+| Saudi national? | Yes | Yes | No |
+| Need sponsorship? (in Saudi Arabia) | No | No | from the user (transferable iqama?) |
+| Currently a student? | Yes | No | No |
+| Bachelor's completed? | No | Yes | from the user |
+| Registered in Tamheer / Hadaf / Jadarat? | from the user | from the user | No |
+| Years of experience | from the user | from the user | from the CV |
+| Notice period | start date | immediately, or from the user | from the user |
+| Current salary | 0 | from the user | ask, or leave as `NEED:` |
+
+Example:
 
 ```js
 rules: [
@@ -27,7 +44,7 @@ rules: [
   ['authori[sz]ed to work|legally (allowed|authorized)', 'No'],  // depends on country & user
   ['commut|relocat|on.?site|willing to work|comfortable|full.?time during|able to attend', 'Yes'],
   ['co.?op letter|training letter|university letter', 'Yes'],
-  ['tamheer|taqat|hadaf', 'No'],
+  ['tamheer|taqat|hadaf|jadarat|تمهير|جدارات|هدف', 'No'],   // Saudis: ask the user
   ['english', 'Professional|Fluent|Advanced'],   // '|' = alternatives, tried in order against the options
   ['arabic', 'Native'],
   // one line per skill the user really has, ABOVE the general years rule:
@@ -64,8 +81,14 @@ Any field that no rule answers comes back as `NEED:` (`R:` radio, `S:` select, `
 - Email:
 - Phone (per country): SA +966 ..., MY +60 ...
 - City (per country):
-- Nationality:            # used only when a form requires it
-- Work authorization / sponsorship (per country):
+- Looking for: co-op / internship / job / graduate program or Tamheer
+- Cities: first choice, others, remote, ready to move?
+- Fields or job titles (and what to avoid):
+- Nationality (said by the user):
+- Work authorization (per country): citizen / iqama (transferable?) / needs sponsorship
+- Saudis only: account in Jadarat? registered in HRDF / Tamheer?
+- Status now: student / graduate / employed (notice period):
+- Driving licence, professional registration (SCE, SOCPA, SCFHS…):
 - Currently a student? / Degree / University / Year / Expected graduation:
 - GPA and scale:
 - Availability: start date, duration, full-time?

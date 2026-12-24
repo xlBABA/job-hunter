@@ -1,0 +1,1464 @@
+{
+"checked": "2026-12-25",
+"sources": [
+{
+"id": "tg-cooptraning_inksa",
+"name": "فرص تدريب تعاوني",
+"url": "https://t.me/s/cooptraning_inksa",
+"group": "telegram",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "no",
+"how": "co-op ads with forms and HR emails"
+},
+{
+"id": "tg-nobthacv1",
+"name": "التدريب التعاوني (NobthaCV)",
+"url": "https://t.me/s/nobthacv1",
+"group": "telegram",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "no",
+"how": "co-op ads by city and major"
+},
+{
+"id": "tg-SALTRAI",
+"name": "SAL فرص تدريب تعاوني",
+"url": "https://t.me/s/SALTRAI",
+"group": "telegram",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "no",
+"how": "co-op ads, computer colleges first"
+},
+{
+"id": "tg-coopksa",
+"name": "فرص التدريب التعاوني",
+"url": "https://t.me/s/coopksa",
+"group": "telegram",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "no",
+"how": "co-op ads with city and majors"
+},
+{
+"id": "tg-ksarejobs",
+"name": "فرص تدريب تعاوني",
+"url": "https://t.me/s/ksarejobs",
+"group": "telegram",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "no",
+"how": "co-op, mixed with course ads (skip those)"
+},
+{
+"id": "tg-it_jobs_coop",
+"name": "فرص وظيفية وتدريبية تقنية",
+"url": "https://t.me/s/it_jobs_coop",
+"group": "telegram",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "tech only; LinkedIn posts tagged #تدريب_تعاوني / #وظيفة"
+},
+{
+"id": "tg-itawteen",
+"name": "وظائف توطين",
+"url": "https://t.me/s/itawteen",
+"group": "telegram",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "jobs, Tamheer and co-op"
+},
+{
+"id": "tg-ewdifh",
+"name": "أي وظيفة",
+"url": "https://t.me/s/ewdifh",
+"group": "telegram",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "all fields, links to the official page"
+},
+{
+"id": "tg-cd4cd",
+"name": "وظيفتك علينا",
+"url": "https://t.me/s/cd4cd",
+"group": "telegram",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "all fields, training that ends in a job"
+},
+{
+"id": "tg-saudijobs24",
+"name": "وظائف السعودية 24",
+"url": "https://t.me/s/saudijobs24",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "all fields, many remote jobs"
+},
+{
+"id": "tg-saudirecruiters",
+"name": "تثقيف وتوظيف",
+"url": "https://t.me/s/saudirecruiters",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "LinkedIn posts, all fields"
+},
+{
+"id": "tg-tmhrjobs",
+"name": "وظائف الخريجين و تمهير",
+"url": "https://t.me/s/tmhrjobs",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad"
+],
+"account": "no",
+"how": "fresh graduates and Tamheer"
+},
+{
+"id": "tg-itcjobs",
+"name": "وظائف التقنية والنظم IT",
+"url": "https://t.me/s/itcjobs",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "IT only"
+},
+{
+"id": "tg-handasiah",
+"name": "وظائف هندسية وفنية",
+"url": "https://t.me/s/handasiah",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "engineering and technical only"
+},
+{
+"id": "tg-m7asbah",
+"name": "وظائف محاسبة ومالية",
+"url": "https://t.me/s/m7asbah",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "accounting and finance only"
+},
+{
+"id": "tg-hrksajobs",
+"name": "وظائف الموارد البشرية",
+"url": "https://t.me/s/hrksajobs",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "HR only"
+},
+{
+"id": "tg-Mksajobs",
+"name": "الوظائف الطبية والصحية",
+"url": "https://t.me/s/Mksajobs",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "medical and health only"
+},
+{
+"id": "tg-mrktobs",
+"name": "وظائف التسويق والعلاقات العامة",
+"url": "https://t.me/s/mrktobs",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "marketing and PR only"
+},
+{
+"id": "tg-logscp",
+"name": "المشتريات واللوجستيات",
+"url": "https://t.me/s/logscp",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "procurement and logistics only"
+},
+{
+"id": "tg-tmknjobs",
+"name": "الوظائف الإدارية المساندة",
+"url": "https://t.me/s/tmknjobs",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "admin support only"
+},
+{
+"id": "tg-psjobs",
+"name": "وظائف التجزئة والخدمات",
+"url": "https://t.me/s/psjobs",
+"group": "telegram",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "no",
+"how": "retail and services only"
+},
+{
+"id": "news-itawteen",
+"name": "وظائف توطين",
+"url": "https://itawteen.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "co-op page: https://itawteen.com/category/coop/"
+},
+{
+"id": "news-linkedksa",
+"name": "ساحة الوظائف",
+"url": "https://linkedksa.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "has a 'تدريب تعاوني' menu page"
+},
+{
+"id": "news-jobbwa",
+"name": "بوابة الوظائف",
+"url": "https://www.jobbwa.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "explains who each ad suits"
+},
+{
+"id": "news-wdeftksa",
+"name": "وظيفتك علينا",
+"url": "https://www.wdeftksa.com/sa/jobs",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "conditions and source of every ad"
+},
+{
+"id": "news-sauditawdhef",
+"name": "توظيف السعودية",
+"url": "https://www.sauditawdhef.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "keep the www, the bare domain is empty"
+},
+{
+"id": "news-saudiemp",
+"name": "توظيف السعودية (saudiemp)",
+"url": "https://www.saudiemp.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "filter by sector and city"
+},
+{
+"id": "news-wadhefa",
+"name": "وظيفة.كوم",
+"url": "https://www.wadhefa.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "news-saudijobs24",
+"name": "وظائف السعودية 24",
+"url": "https://www.saudijobs24.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "filters: city, remote, women, degree"
+},
+{
+"id": "news-jobzaty",
+"name": "جوبذاتي",
+"url": "https://www.jobzaty.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "filters: field, city, big companies"
+},
+{
+"id": "news-alwdaif",
+"name": "إعلانات الوظائف",
+"url": "https://www.alwdaif.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "news-shoghll",
+"name": "شغل كوم",
+"url": "https://shoghll.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "news-tm",
+"name": "إدارة الكفاءات",
+"url": "https://tm.com.sa/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "news-kedmah",
+"name": "خدمتي",
+"url": "https://www.kedmah.com/",
+"group": "news",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "kala",
+"name": "kala",
+"url": "https://kala-ksa.com/",
+"group": "student-platforms",
+"who": "all",
+"for": [
+"coop",
+"job"
+],
+"account": "yes",
+"how": "co-op and jobs with flexible duration"
+},
+{
+"id": "nkta",
+"name": "NKTA",
+"url": "https://nktaksa.com/",
+"group": "student-platforms",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "yes",
+"how": "internships; sign-up asks for the university email"
+},
+{
+"id": "darbak",
+"name": "دربك",
+"url": "https://darbak.space/",
+"group": "student-platforms",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "no",
+"how": "where to train by major, plus students' interview experiences"
+},
+{
+"id": "university",
+"name": "The user's own university co-op office or platform",
+"url": "",
+"group": "student-platforms",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "yes",
+"how": "ask the user; many Saudi universities have a co-op platform (e.g. King Saud University)"
+},
+{
+"id": "linkedin-sa",
+"name": "LinkedIn Saudi Arabia",
+"url": "https://www.linkedin.com/jobs/",
+"group": "boards",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "linkedin.md, geoId 100459316"
+},
+{
+"id": "sabbar",
+"name": "Sabbar صبّار",
+"url": "https://sabbar.com/en/jobs",
+"group": "boards",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "has filters: Saudis only, fresh graduates, remote, female-only workplace"
+},
+{
+"id": "indeed-sa",
+"name": "Indeed Saudi",
+"url": "https://sa.indeed.com/",
+"group": "boards",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "search co-op, internship, تدريب تعاوني, and the field"
+},
+{
+"id": "bayt",
+"name": "Bayt",
+"url": "https://www.bayt.com/en/saudi-arabia/jobs/",
+"group": "boards",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "internships: /en/saudi-arabia/jobs/internship-jobs/"
+},
+{
+"id": "tanqeeb",
+"name": "Tanqeeb تنقيب",
+"url": "https://saudi.tanqeeb.com/ar",
+"group": "boards",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "collects ads from other sites; open the original"
+},
+{
+"id": "mihnati",
+"name": "Mihnati مهنتي",
+"url": "https://www.mihnati.com/",
+"group": "boards",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "gulftalent",
+"name": "GulfTalent",
+"url": "https://www.gulftalent.com/saudi-arabia/jobs",
+"group": "boards",
+"who": "all",
+"for": [
+"job"
+],
+"account": "yes",
+"how": "experienced roles mostly"
+},
+{
+"id": "naukrigulf",
+"name": "Naukrigulf",
+"url": "https://www.naukrigulf.com/jobs-in-saudi-arabia",
+"group": "boards",
+"who": "all",
+"for": [
+"job"
+],
+"account": "yes",
+"how": "experienced roles mostly"
+},
+{
+"id": "akhtaboot",
+"name": "Akhtaboot",
+"url": "https://www.akhtaboot.com/en/saudi-arabia/jobs",
+"group": "boards",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "yes",
+"how": "few Saudi ads"
+},
+{
+"id": "baaeed",
+"name": "Baaeed بعيد",
+"url": "https://baaeed.com/",
+"group": "boards",
+"who": "all",
+"for": [
+"job"
+],
+"account": "yes",
+"how": "remote jobs in Arabic"
+},
+{
+"id": "startups",
+"name": "Saudi startups (Foodics, Salla, Lucidya, COGNNA, Tamara, Gathern, Syarah, Mrsool, Jisr, Lean, Sarj…)",
+"url": "",
+"group": "startups",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "scripts/careers-helper.js: CAR.startups() reads all their open jobs at once, no account"
+},
+{
+"id": "buildsaudi",
+"name": "BuildSaudi",
+"url": "https://buildsaudi.co/jobs/",
+"group": "startups",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no",
+"how": "160+ funded Saudi startups with their careers pages; use the 'التقديم اليدوي' link"
+},
+{
+"id": "su-unifonic",
+"name": "Unifonic",
+"url": "https://jobs.unifonic.com/",
+"group": "startups",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "su-rewaa",
+"name": "Rewaa رواء",
+"url": "https://rewaa.com/careers/",
+"group": "startups",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "su-mozn",
+"name": "Mozn",
+"url": "https://www.mozn.ai/careers",
+"group": "startups",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "su-humain",
+"name": "HUMAIN",
+"url": "https://www.humain.com/en/careers",
+"group": "startups",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "su-nana",
+"name": "Nana",
+"url": "https://nana.sa/careers",
+"group": "startups",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "su-hala",
+"name": "HALA",
+"url": "https://job-boards.greenhouse.io/hala",
+"group": "startups",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "su-thmanyah",
+"name": "Thmanyah ثمانية",
+"url": "https://thmanyah.com/",
+"group": "startups",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "no"
+},
+{
+"id": "co-aramco",
+"name": "Aramco",
+"url": "https://www.aramco.com/en/careers",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"saudi_only_for": [
+"coop",
+"grad"
+],
+"account": "yes",
+"how": "university internship: about 2 windows a year; international applicants have their own page"
+},
+{
+"id": "co-sabic",
+"name": "SABIC",
+"url": "https://jobs.sabic.com/search/?q=cooperative",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "co-op needs a university letter and GPA 2.5/4 or 3.5/5"
+},
+{
+"id": "co-stc",
+"name": "stc",
+"url": "https://careers.stc.com.sa/content/Development-Programs/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"saudi_only_for": [
+"coop",
+"grad"
+],
+"account": "yes",
+"how": "co-op is for Saudi students at universities inside the Kingdom"
+},
+{
+"id": "co-elm",
+"name": "Elm علم",
+"url": "https://career.elm.sa/elm/go/coop-trainee-and-training-programs/8483100/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "co-op 4–7 months, GPA 3.2/4 or 4/5, must be a graduation requirement"
+},
+{
+"id": "co-emdad",
+"name": "Emdad by Elm",
+"url": "https://people-ksa.com/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-maaden",
+"name": "Ma'aden معادن",
+"url": "https://careers.maaden.com/gb/en/search-results",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "co-roshn",
+"name": "ROSHN روشن",
+"url": "https://www.roshn.sa/careers",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"saudi_only_for": [
+"coop",
+"grad"
+],
+"account": "yes",
+"how": "co-op is in the last semester, GPA 2.75/4"
+},
+{
+"id": "co-redsea",
+"name": "Red Sea Global",
+"url": "https://www.redseaglobal.com/en/careers/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "co-neom",
+"name": "NEOM",
+"url": "https://careers.neom.com/careers",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-qiddiya",
+"name": "Qiddiya القدية",
+"url": "https://qiddiya.com/ar/careers/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-pif",
+"name": "PIF graduate program",
+"url": "https://www.pif.gov.sa/en/careers/graduate-development-program/",
+"group": "employers",
+"who": "saudi",
+"for": [
+"grad"
+],
+"account": "yes",
+"how": "opens once a year"
+},
+{
+"id": "co-se",
+"name": "Saudi Energy (electricity)",
+"url": "https://jobs.se.com.sa/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "co-op and industrial training program"
+},
+{
+"id": "co-nwc",
+"name": "National Water Company",
+"url": "https://fa-esst-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "email code",
+"how": "Oracle: CAR.oracle()"
+},
+{
+"id": "co-nahdi",
+"name": "Nahdi النهدي",
+"url": "https://efan.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "email code",
+"how": "Oracle: CAR.oracle()"
+},
+{
+"id": "co-nhc",
+"name": "NHC الوطنية للإسكان",
+"url": "https://eghj.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "email code",
+"how": "Oracle: CAR.oracle()"
+},
+{
+"id": "co-safe",
+"name": "SAFE سيف co-op site",
+"url": "https://fa-esiu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "email code",
+"how": "Oracle: CAR.oracle()"
+},
+{
+"id": "co-mobily",
+"name": "Mobily موبايلي",
+"url": "https://careers.mobily.com.sa/en/sites/opportunities",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "co-zain",
+"name": "Zain KSA",
+"url": "https://myzain.sa.zain.com/autoforms/portal/site/zainsa/careers?AF_language=en",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-rajhi",
+"name": "Al Rajhi Bank",
+"url": "https://careers.alrajhibank.com.sa/en/saudi-arabia/jobs/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "co-alinma",
+"name": "Alinma الإنماء",
+"url": "https://career.alinma.com/en/public/jobs",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "co-snb",
+"name": "SNB الأهلي",
+"url": "https://www.alahli.com/en/pages/about-us/careers/snb-cooperative-training-program",
+"group": "employers",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "yes"
+},
+{
+"id": "co-saib",
+"name": "Saudi Investment Bank",
+"url": "https://careers.saib.com.sa/en/saudi-arabia/jobs/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"saudi_only_for": [
+"grad"
+],
+"account": "yes"
+},
+{
+"id": "co-derayah",
+"name": "Derayah دراية",
+"url": "https://careers.derayah.com/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-bupa",
+"name": "Bupa Arabia",
+"url": "https://careers.bupa.com.sa/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-wataniya",
+"name": "Wataniya Insurance",
+"url": "https://careers.wataniya.com.sa/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-sgs",
+"name": "Saudi Ground Services",
+"url": "https://175102.jobs2web.com/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "if the page is empty, search the company on LinkedIn"
+},
+{
+"id": "co-catrion",
+"name": "Catrion كاتريون",
+"url": "https://careers.catrion.com/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-flyadeal",
+"name": "flyadeal",
+"url": "https://careers.flyadeal.com/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-riyadhair",
+"name": "Riyadh Air",
+"url": "https://careers-riyadhair.icims.com/jobs/search",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "if it does not open, search the company on LinkedIn"
+},
+{
+"id": "co-hha",
+"name": "Haji Husein Alireza (HHA)",
+"url": "https://careers.hha.com.sa/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "co-yasref",
+"name": "YASREF and SAMREF (Yanbu refineries)",
+"url": "",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "search the company on LinkedIn and the news sites for the current link"
+},
+{
+"id": "co-kapsarc",
+"name": "KAPSARC",
+"url": "https://www.kapsarc.org/internship/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad"
+],
+"account": "?"
+},
+{
+"id": "co-kpmg",
+"name": "KPMG",
+"url": "https://slccareers.kpmg.com/",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "co-deloitte",
+"name": "Deloitte Middle East",
+"url": "https://middleeastjobs.deloitte.com/careersME/SearchJobs",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "co-multinationals",
+"name": "International companies in the Kingdom (Visa, HPE, Qualcomm, GE Vernova, Motorola Solutions, SLB, Halliburton, Siemens, PwC, EY…)",
+"url": "",
+"group": "employers",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes",
+"how": "search '<company> careers Saudi Arabia intern'; often open to all nationalities"
+},
+{
+"id": "gov-sdaia",
+"name": "SDAIA سدايا co-op",
+"url": "https://athkax.sdaia.gov.sa/coop",
+"group": "government",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "?",
+"how": "may not open from outside the Kingdom"
+},
+{
+"id": "gov-mcit",
+"name": "Ministry of Communications (MCIT) co-op form",
+"url": "https://mcit.gov.sa/en/node/add/co_recruitment",
+"group": "government",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "no",
+"how": "form without an account; may not open from outside the Kingdom"
+},
+{
+"id": "gov-mewa",
+"name": "Ministry of Environment, Water and Agriculture co-op",
+"url": "https://www.mewa.gov.sa/en/Ministry/AboutMinistry/Employment/CooperativeTraining/Pages/default.aspx",
+"group": "government",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "?",
+"how": "same menu has Tamheer and the Ghiras graduate program"
+},
+{
+"id": "gov-mim-jobs",
+"name": "Ministry of Industry jobs",
+"url": "https://ministry15.jobs.hr.cloud.sap/search",
+"group": "government",
+"who": "all",
+"for": [
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "gov-mim",
+"name": "Ministry of Industry co-op",
+"url": "https://www.mim.gov.sa/en/recruitment/cooperative-training-program",
+"group": "government",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "?",
+"how": "Riyadh, Jeddah and other cities"
+},
+{
+"id": "gov-estidamah",
+"name": "Estidamah co-op",
+"url": "https://estidamah.gov.sa/en/eservices/trainingRequest/Pages/default.aspx",
+"group": "government",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "yes",
+"how": "opens the Naama sign-in (naama.sa)"
+},
+{
+"id": "gov-mahd",
+"name": "MAHD Sports Academy",
+"url": "https://mahd.gov.sa/en/careers",
+"group": "government",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "gov-taqeem",
+"name": "TAQEEM تقييم",
+"url": "https://taqeem.gov.sa/en/jobs",
+"group": "government",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "?"
+},
+{
+"id": "gov-makkah",
+"name": "Makkah Municipality co-op",
+"url": "https://hmm.gov.sa/esrvc/coop.php",
+"group": "government",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "?",
+"how": "opens before each semester"
+},
+{
+"id": "gov-expro",
+"name": "EXPRO",
+"url": "https://careers.expro.gov.sa/",
+"group": "government",
+"who": "all",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "yes"
+},
+{
+"id": "gov-sidf",
+"name": "Saudi Industrial Development Fund (SIDF) co-op",
+"url": "https://www.sidf.gov.sa/Coop",
+"group": "government",
+"who": "saudi",
+"for": [
+"coop"
+],
+"account": "Nafath",
+"how": "GPA 3.2/4 or 4/5"
+},
+{
+"id": "gov-gastat",
+"name": "GASTAT (statistics) co-op",
+"url": "https://www.stats.gov.sa/cooperative-training",
+"group": "government",
+"who": "saudi",
+"for": [
+"coop"
+],
+"account": "?"
+},
+{
+"id": "gov-mc",
+"name": "Ministry of Commerce co-op requests",
+"url": "https://mc.gov.sa/en/contactus/Pages/TrainingRequestmessage.aspx",
+"group": "government",
+"who": "all",
+"for": [
+"coop"
+],
+"account": "?"
+},
+{
+"id": "gov-seasonal",
+"name": "Other ministries and authorities (Finance, Tourism, Transport, SAMA, NCA, GOSI, ZATCA, SASO, Haramain authority, National Guard Health…)",
+"url": "",
+"group": "government",
+"who": "all",
+"for": [
+"coop",
+"grad"
+],
+"account": "?",
+"how": "they open for a few days: search 'التدريب التعاوني <year> <name>' and the news sites; most want Saudi nationals, read the page"
+},
+{
+"id": "jadarat",
+"name": "Jadarat جدارات",
+"url": "https://jadarat.sa/",
+"group": "saudi-only",
+"who": "saudi",
+"for": [
+"coop",
+"grad",
+"job"
+],
+"account": "Nafath",
+"how": "the national job platform: government, semi-government and private jobs"
+},
+{
+"id": "hrdf-coop",
+"name": "HRDF (Hadaf) co-op هدف",
+"url": "https://www.hrdf.org.sa/products-and-services/programs/individuals/training/cooperative-training/apply/",
+"group": "saudi-only",
+"who": "saudi",
+"for": [
+"coop"
+],
+"account": "Jadarat + HRDF",
+"how": "in-person co-op for diploma and bachelor students"
+},
+{
+"id": "tamheer",
+"name": "Tamheer تمهير",
+"url": "https://www.hrdf.org.sa/",
+"group": "saudi-only",
+"who": "saudi",
+"for": [
+"grad"
+],
+"account": "Jadarat + HRDF",
+"how": "paid on-the-job training for graduates"
+},
+{
+"id": "tantaf",
+"name": "Training that ends in a job تدريب منتهي بالتوظيف",
+"url": "https://jadarat.sa/",
+"group": "saudi-only",
+"who": "saudi",
+"for": [
+"grad",
+"job"
+],
+"account": "Nafath"
+},
+{
+"id": "military",
+"name": "Interior Ministry and military recruitment",
+"url": "https://jobs.sa/",
+"group": "saudi-only",
+"who": "saudi",
+"for": [
+"job"
+],
+"account": "Absher",
+"how": "only if the user asks for military jobs"
+}
+]
+}
