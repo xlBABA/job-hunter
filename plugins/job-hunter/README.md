@@ -1,21 +1,17 @@
 # job-hunter
 
-<div dir="rtl">
+## What is this?
 
-## وش هذا؟
+A Claude plugin that **makes your CV and applies to jobs for you**.
 
-إضافة لـ Claude **تسوي سيرتك وتقدّم على الوظائف والتدريب بدالك**.
+Instead of spending hours searching and typing the same details into every site, you give it your info once and it does the rest:
 
-بدل ما تقعد ساعات تدوّر وتعبّي نفس البيانات في كل موقع، تعطيه معلوماتك مرة وحدة وهو يكمّل:
+1. **Makes your CV:** one clean page that hiring systems (ATS) can read, or it uses the CV you already have.
+2. **Finds jobs:** on LinkedIn, JobStreet, Telegram channels and company sites.
+3. **Applies for you:** only to jobs that fit you, answering questions with your real info.
+4. **Gives you a report:** where it applied, what it needs from you, and what it skipped and why.
 
-1. **يجهّز سيرتك:** صفحة وحدة مرتبة تقراها أنظمة التوظيف (ATS)، أو يستخدم سيرتك الجاهزة.
-2. **يدوّر لك:** في لينكدإن وJobStreet وقنوات تيليجرام ومواقع الشركات.
-3. **يقدّم عنك:** على اللي يناسبك بس، ويجاوب الأسئلة من معلوماتك الحقيقية.
-4. **يعطيك تقرير:** وين قدّم، ووش يحتاج منك، ووش تخطّى وليش.
-
-ينفع للي يدوّر تدريب تعاوني أو صيفي أو وظيفة.
-
-</div>
+Good for internships, co-op training and jobs.
 
 <img src="../../docs/sample-cv.png" width="380" alt="Sample CV"> <img src="../../docs/sample-report.png" width="300" alt="Sample report">
 
