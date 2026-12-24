@@ -1,7 +1,7 @@
 {
   "name": "job-hunter",
-  "version": "0.1.0",
-  "description": "Builds ATS-friendly CVs and applies to jobs, internships and co-ops for you across LinkedIn, Telegram, Google Forms, job boards and company sites — then tracks replies.",
+  "version": "0.2.0",
+  "description": "Builds ATS-friendly CVs and applies to jobs, internships and co-ops for you across LinkedIn, JobStreet, Telegram, Google Forms, job boards and company sites — then tracks replies.",
   "author": { "name": "Mohammad Hawasmir", "url": "https://github.com/xlBABA" },
   "homepage": "https://github.com/xlBABA/job-hunter",
   "repository": "https://github.com/xlBABA/job-hunter",

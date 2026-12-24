@@ -11,6 +11,8 @@
 // Upload tip: base64 strings are big. Store once with
 //   localStorage.__JH_CV = '<base64>'   (split across several calls if needed, then join)
 // and call await JHF.upload(i) without b64. Remove it at the end: localStorage.removeItem('__JH_CV').
+// The base64 can also travel to other sites in the same tab - see "Moving the CV" in references/forms-and-email.md.
+// "Other" free-text boxes: type them with the browser's real typing action; values set by script are rejected.
 // Item indexes shift after an upload adds a file chip — call JHF.items() again before using indexes.
 (() => {
   const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -82,7 +84,9 @@
       b.click(); return b.innerText.trim();
     },
     missing() { return [...document.querySelectorAll('[role=alert]')].map(a => a.innerText.trim()).filter(Boolean); },
-    done() { return /Your response has been recorded|تم تسجيل ردك/.test(document.body.innerText); },
+    // Some forms use their own thank-you text, so also check that no Submit button is left and look at a screenshot.
+    submitLeft() { return [...document.querySelectorAll('[role=button]')].some(x => /^(Submit|إرسال)$/.test(x.innerText.trim())); },
+    done() { return /Your response has been recorded|تم تسجيل ردك|تم تسجيل ردّك/.test(document.body.innerText); },
   };
   return 'JHF ready';
 })();

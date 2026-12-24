@@ -25,3 +25,4 @@ Each section has `title` and `type`:
 `**bold**` works inside any text.
 
 Options: `--size 9.2` body size (min 8.6), `--letter` for US Letter, `--font X.ttf --font-bold Y.ttf --rtl` for Arabic (needs `pip install arabic-reshaper python-bidi` and an Arabic TTF such as Noto Naskh Arabic).
+In `--rtl` mode `**bold**` inside a sentence is ignored. Many ATS read Arabic PDFs poorly: offer an English version too when the job form accepts one.

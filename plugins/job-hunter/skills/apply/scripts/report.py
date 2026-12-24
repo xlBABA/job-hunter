@@ -10,6 +10,7 @@ Reads the sheets written by tracker.py: Applied, Needs You (owner = you | next r
 Needs: pip install openpyxl
 """
 import argparse
+import re
 from datetime import date
 from html import escape as e
 
@@ -62,6 +63,8 @@ def build(args):
     since = args.since or date.today().isoformat()
     applied = rows(wb, "Applied", since)
     needs = rows(wb, "Needs You", since)
+    # nearest deadline first; entries without a date go last
+    needs.sort(key=lambda n: n.get("deadline") if re.match(r"\d{4}-\d\d-\d\d", n.get("deadline") or "") else "9999")
     you = [n for n in needs if (n.get("owner") or "you").lower().startswith("you")]
     queued = [n for n in needs if n not in you]
     skipped = rows(wb, "Skipped", since)

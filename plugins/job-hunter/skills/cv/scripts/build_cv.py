@@ -31,68 +31,99 @@ import sys
 from xml.sax.saxutils import escape
 
 from reportlab.lib.colors import black
-from reportlab.lib.enums import TA_CENTER
+from reportlab.lib.enums import TA_CENTER, TA_LEFT, TA_RIGHT
 from reportlab.lib.pagesizes import A4, LETTER
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
-from reportlab.platypus import HRFlowable, KeepTogether, Paragraph, SimpleDocTemplate, Spacer
+from reportlab.pdfbase.pdfmetrics import stringWidth
+from reportlab.platypus import HRFlowable, KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table
 
 FONT, BOLD = "Helvetica", "Helvetica-Bold"
 RTL = False
-
-
-def shape(text):
-    """Reshape Arabic/RTL text when the optional libraries are present."""
-    if not RTL:
-        return text
-    try:
-        import arabic_reshaper
-        from bidi.algorithm import get_display
-        return get_display(arabic_reshaper.reshape(text))
-    except ImportError:
-        return text
+WIDTH = 0
 
 
 def md(text):
     """Escape XML, then turn **bold** into <b>bold</b>."""
-    text = escape(shape(str(text)))
-    return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
+    return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", escape(str(text)))
+
+
+def visual(text):
+    """One line of Arabic/Hebrew text: join the letters, then put it in display order."""
+    import arabic_reshaper
+    from bidi.algorithm import get_display
+    return get_display(arabic_reshaper.reshape(text), base_dir="R")
+
+
+def para(text, style, bullet=False):
+    """A paragraph. Right-to-left text is wrapped here first: reversing it before wrapping would put the last line on top."""
+    if not RTL:
+        return Paragraph(md(text), style, bulletText="•" if bullet else None)
+    import arabic_reshaper
+    text = str(text).replace("**", "")
+    width = WIDTH - (9 if bullet else 0)
+    lines, cur = [], ""
+    for word in text.split():
+        trial = (cur + " " + word).strip()
+        if cur and stringWidth(arabic_reshaper.reshape(trial), style.fontName, style.fontSize) > width:
+            lines.append(cur)
+            cur = word
+        else:
+            cur = trial
+    lines.append(cur)
+    body = "<br/>".join(escape(visual(x)) for x in lines)
+    if not bullet:
+        return Paragraph(body, style)
+    # bullet on the right, next to the first line
+    t = Table([[Paragraph(body, style), Paragraph("•", style)]], colWidths=[WIDTH - 9, 9])
+    t.setStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+                ("TOPPADDING", (0, 0), (-1, -1), 0), ("BOTTOMPADDING", (0, 0), (-1, -1), 0), ("VALIGN", (0, 0), (-1, -1), "TOP")])
+    return t
 
 
 def styles(size):
-    base = dict(fontName=FONT, fontSize=size, leading=size * 1.32, textColor=black)
+    base = dict(fontName=FONT, fontSize=size, leading=size * 1.32, textColor=black, alignment=TA_RIGHT if RTL else TA_LEFT)
     return {
         "name": ParagraphStyle("name", fontName=BOLD, fontSize=size + 11, leading=size + 15, alignment=TA_CENTER),
         "contact": ParagraphStyle("contact", **{**base, "alignment": TA_CENTER, "fontSize": size - 0.3}),
-        "h": ParagraphStyle("h", fontName=BOLD, fontSize=size + 1.5, leading=size + 3, spaceBefore=7, spaceAfter=1),
+        "h": ParagraphStyle("h", alignment=TA_RIGHT if RTL else TA_LEFT, fontName=BOLD, fontSize=size + 1.5, leading=size + 3, spaceBefore=7, spaceAfter=1),
         "body": ParagraphStyle("body", **base),
         "entry": ParagraphStyle("entry", **{**base, "fontName": BOLD, "spaceBefore": 2.5}),
-        "bullet": ParagraphStyle("bullet", **{**base, "leftIndent": 9, "bulletIndent": 1}),
+        "bullet": ParagraphStyle("bullet", **(base if RTL else {**base, "leftIndent": 9, "bulletIndent": 1})),
     }
 
 
+SEP = "\u00a0\u00a0|\u00a0\u00a0"
+
+
+def row(items, style):
+    """Short items on one line. In RTL each item is ordered on its own, so phone numbers keep their digits in order."""
+    if not RTL:
+        return para(SEP.join(str(x) for x in items), style)
+    arabic = re.compile(r"[\u0590-\u08ff]")
+    parts = [visual(str(x)) if arabic.search(str(x)) else str(x) for x in items]
+    return Paragraph(escape(SEP.join(reversed(parts))), style)
+
+
 def section(sec, st):
-    out = [Paragraph(md(sec["title"].upper()), st["h"]),
+    out = [para(sec["title"].upper(), st["h"]),
            HRFlowable(width="100%", thickness=0.6, color=black, spaceBefore=0, spaceAfter=3)]
     kind = sec.get("type", "text")
     if kind == "text":
-        out.append(Paragraph(md(sec["text"]), st["body"]))
+        out.append(para(sec["text"], st["body"]))
     elif kind == "lines":
-        out += [Paragraph(md(x), st["body"]) for x in sec["items"]]
+        out += [para(x, st["body"]) for x in sec["items"]]
     elif kind == "bullets":
-        out += [Paragraph(md(x), st["bullet"], bulletText="•") for x in sec["items"]]
+        out += [para(x, st["bullet"], bullet=True) for x in sec["items"]]
     elif kind == "keyvalue":
-        out += [Paragraph(f"<b>{md(k)}:</b> {md(v)}", st["body"]) for k, v in sec["items"]]
+        out += [para(f"**{k}:** {v}", st["body"]) for k, v in sec["items"]]
     elif kind == "inline":
-        out.append(Paragraph("&nbsp;&nbsp;|&nbsp;&nbsp;".join(md(x) for x in sec["items"]), st["body"]))
+        out.append(row(sec["items"], st["body"]))
     elif kind == "entries":
         for it in sec["items"]:
-            head = md(it["heading"])
-            if it.get("meta"):
-                head += "&nbsp;&nbsp;|&nbsp;&nbsp;" + md(it["meta"])
-            block = [Paragraph(head, st["entry"])]
-            block += [Paragraph(md(x), st["body"]) for x in it.get("lines", [])]
-            block += [Paragraph(md(x), st["bullet"], bulletText="•") for x in it.get("bullets", [])]
+            block = [para(it["heading"] + (SEP + it["meta"] if it.get("meta") else ""), st["entry"])]
+            block += [para(x, st["body"]) for x in it.get("lines", [])]
+            block += [para(x, st["bullet"], bullet=True) for x in it.get("bullets", [])]
             out.append(KeepTogether(block))
     else:
         sys.exit(f"Unknown section type: {kind}")
@@ -100,12 +131,14 @@ def section(sec, st):
 
 
 def build(data, path, size, pagesize):
+    global WIDTH
+    WIDTH = pagesize[0] - 30 * mm - 12  # page minus margins and the frame's own padding
     st = styles(size)
-    story = [Paragraph(md(data["name"]), st["name"]), Spacer(1, 2)]
+    story = [para(data["name"], st["name"]), Spacer(1, 2)]
     if data.get("contact"):
-        story.append(Paragraph("&nbsp;&nbsp;|&nbsp;&nbsp;".join(md(x) for x in data["contact"]), st["contact"]))
+        story.append(row(data["contact"], st["contact"]))
     if data.get("links"):
-        story.append(Paragraph("&nbsp;&nbsp;|&nbsp;&nbsp;".join(md(x) for x in data["links"]), st["contact"]))
+        story.append(row(data["links"], st["contact"]))
     for sec in data["sections"]:
         story += section(sec, st)
     doc = SimpleDocTemplate(path, pagesize=pagesize, leftMargin=15 * mm, rightMargin=15 * mm,
@@ -133,6 +166,14 @@ def main():
         pdfmetrics.registerFont(TTFont("CVBold", a.font_bold or a.font))
         FONT, BOLD = "CVRegular", "CVBold"
     RTL = a.rtl
+    if RTL:
+        if not a.font:
+            sys.exit("--rtl needs an Arabic font: --font Regular.ttf --font-bold Bold.ttf")
+        try:
+            import arabic_reshaper  # noqa: F401
+            import bidi.algorithm  # noqa: F401
+        except ImportError:
+            sys.exit("--rtl needs: pip install arabic-reshaper python-bidi")
     with open(a.json, encoding="utf-8") as f:
         data = json.load(f)
     pages = build(data, a.pdf, a.size, LETTER if a.letter else A4)

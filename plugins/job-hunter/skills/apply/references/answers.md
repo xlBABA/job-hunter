@@ -8,9 +8,12 @@ Keep the user's answers in `job-hunter/answers.md` (template below). Build it fr
 2. **Known** — the answer is in `answers.md`. Use it.
 3. **Unknown or personal** — salary expectation if not set, a specific certification, a yes/no that changes eligibility, an essay. **Stop and ask the user** in one short message, then save the answer to `answers.md` and continue. If the user is away, put the job in the tracker's "Needs You" sheet and move on.
 
+**Experience questions — never use a catch-all "No".** A rule like `['experience', 'No']` undersells the user ("Do you have data entry experience?" → No, when their CV shows it). For each skill or tool in the question: in the CV/profile → "Yes" (or the true number of years); clearly not → "No"; not sure → leave it as `NEED:` and ask. After each batch, read the answers that were sent and fix any wrong rule before the next one.
+
 Always truthful: never claim a nationality, degree, graduation, certification, or experience the user does not have — answer "No" honestly and let the employer decide. If a posting is plainly closed to the user (e.g. "nationals only"), skip it instead of applying.
 
-## LinkedIn rules (JH.rules) built from answers.md
+## Rules for LinkedIn (JH.rules) and JobStreet (JS.rules), built from answers.md
+Put questions in every language the ads use, e.g. `['saudi national|سعودي الجنسية', 'No|لا']`, `['متطلب للتخرج', 'Yes|نعم']`.
 Order matters (first match wins). Example for a student; replace values from the user's answers:
 
 ```js
@@ -27,7 +30,10 @@ rules: [
   ['tamheer|taqat|hadaf', 'No'],
   ['english', 'Professional|Fluent|Advanced'],   // '|' = alternatives, tried in order against the options
   ['arabic', 'Native'],
-  ['years of experience|how many years|months of experience', '0'],
+  // one line per skill the user really has, ABOVE the general years rule:
+  ['experience.*(python|data entry|excel)', 'Yes'],
+  ['how many years.*(python|excel)', '1'],
+  ['years of (professional|full.?time|work) experience', '0'],   // no general "experience" rule: unknown ones must come back as NEED
   ['how many .*projects', '3'],
   ['gpa.*(above|at least|more than)|minimum gpa', 'Yes'],
   ['gpa|cgpa|grade point', '3.5'],
@@ -66,6 +72,8 @@ Any field that no rule answers comes back as `NEED:` (`R:` radio, `S:` select, `
 - Expected salary or stipend (per country, or "skip"):
 - Languages + levels:
 - Years of experience:
+- Skills with true experience (Yes / years):
+- Work history dates (month/year start – end):
 - Links: LinkedIn, GitHub, portfolio
 - Short cover letter (3–4 lines):
 - Other answers learned:

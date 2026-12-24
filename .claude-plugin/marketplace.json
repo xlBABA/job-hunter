@@ -10,7 +10,7 @@
       "name": "job-hunter",
       "source": "./plugins/job-hunter",
       "description": "/cv, /apply and /followup — ATS CVs, automatic job applications and reply tracking.",
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }

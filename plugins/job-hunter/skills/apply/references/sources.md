@@ -16,16 +16,20 @@ The seed lists below are only a starting point. The real job is the **discovery 
 - **Job boards**: Indeed (country site), Glassdoor, Bayt (Gulf), GulfTalent, Naukrigulf, Wuzzuf (Egypt), Prosple.
 
 ## Saudi Arabia
-- Telegram public channels (read through the web preview `https://t.me/s/<channel>`; page older posts with `?before=<id>`, newer with `?after=<id>`):
-  - `cooptraning_inksa` — co-op / internship ads, many with Google Forms and HR emails
+- **Telegram public channels** — often the fastest source, with deadlines and direct links. Only *channels* have a public page (`https://t.me/s/<channel>`, no account or joining); groups, private channels and WhatsApp can't be read. Open one in the browser, paste `scripts/telegram-helper.js`, then `await TG.pull(['cooptraning_inksa','coopksa','cd4cd','ewdifh'], {days: 14})`:
+  - `cooptraning_inksa` — co-op ads, many with Google Forms and HR emails
+  - `coopksa` — "فرص التدريب التعاوني", co-op places listed with city and majors
   - `cd4cd` — "وظيفتك علينا" (jobs, training-to-hire programs)
-  - `ewdifh` — "أي وظيفة"
-- Job news sites that repost co-op ads with apply links: wdeftksa.com, linkedksa.com, jobzaty.com, alwdaif.com, itawteen.com, shoghll.com.
+  - `ewdifh` — "أي وظيفة" (direct links to the official page)
+  - The user's own suggestions, or names found in ads: check with `await TG.exists(['name'])`, add the good ones to `job-hunter/sources.md`.
+- Job news sites that repost co-op ads with apply links: wdeftksa.com, linkedksa.com, jobzaty.com, alwdaif.com, itawteen.com, shoghll.com. Open the ad there before applying: it lists the conditions (nationality, year, duration) the channel post leaves out.
+- Training platforms: kala-ksa.com (co-op places with adjustable duration; student account + university letter).
 - Big employers' own portals (most on Oracle/SuccessFactors/Workday): Aramco, SABIC, stc, Elm, Tawal, Mobily, Zain, SDAIA, NCA, Saudi banks (Alinma, Al Rajhi, SNB), Ma'aden, Red Sea Global, NEOM, Qiddiya, ROSHN, National Water Company, GOSI.
 - **Watch for** (put in Skipped when they apply): "Saudi nationals only", "registered in Tamheer / Taqat / Hadaf" (graduates), "Saudi university students only", a university drop-down without the user's university, "female only".
 
 ## Malaysia
-- LinkedIn (geoId 106808692), JobStreet (my.jobstreet.com), Hiredly, Indeed Malaysia (malaysia.indeed.com), Maukerja, Glints, Prosple Malaysia.
+- **JobStreet** (my.jobstreet.com) — start here, see `jobstreet.md`.
+- LinkedIn (geoId 106808692), Hiredly, Indeed Malaysia (malaysia.indeed.com), Maukerja, Glints, Prosple Malaysia.
 - MyNext by TalentCorp (government internship platform).
 - University career centres' internship bulletins (search `"internship bulletin" site:edu.my`).
 - **Watch for**: "Malaysian only", "must speak Mandarin", "6-month internship" when the user has less.
@@ -35,5 +39,6 @@ The seed lists below are only a starting point. The real job is the **discovery 
 2. Open the best 2–3 results. For each page that lists many jobs, note it as a **new source** and harvest it.
 3. On every job ad, look for links out (company career page, a Telegram/WhatsApp channel, a forms link) — follow them; they often lead to more openings.
 4. Add every new source to `job-hunter/sources.md` (one line: name, URL, what it has, date checked) so the next run starts from there.
-5. Stop a source when two passes in a row give nothing new. Move to the next query.
-6. Keep going until the user's target count is reached, the user stops you, or ~3 rounds find nothing new — then report.
+5. If a page shows a "verify you are human" check, leave it and look for the same job on the employer's own site.
+6. Stop a source when two passes in a row give nothing new. Move to the next query.
+7. Keep going until the user's target count is reached, the user stops you, or ~3 rounds find nothing new — then report.
